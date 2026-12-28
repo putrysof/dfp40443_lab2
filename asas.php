@@ -4,7 +4,7 @@ $markah = [78, 45, 90];
 $pelajar = ['nama' => 'Aisyah', 'aktif' => true];
 
 var_dump('5' == 5);
-var_dump('5' === 5);
+var_dump('5' == 5);
 
 echo "<h1>Keputusan {$pelajar['nama']}</h1>";
 foreach ($markah as $i => $m) {
